@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://analyticsindiamag.com/ai-highlights/indias-100-most-influential-people-in-ai/" target="_blank" rel="noopener noreferrer"><strong>India’s 100 Most Influential People in AI</strong></a>
+  <a href="https://cleantechnica.com/2026/02/28/world-models-free-energy-and-a-plastic-dinosaur/" target="_blank" rel="noopener noreferrer"><strong>World Models, Free Energy, and a Plastic Dinosaur</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2025-08-12_02-07</em></p>
+<p align="center"><em>📅 Published: 2026-03-01_00-52</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
