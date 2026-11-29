@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://cleantechnica.com/2026/02/28/world-models-free-energy-and-a-plastic-dinosaur/" target="_blank" rel="noopener noreferrer"><strong>World Models, Free Energy, and a Plastic Dinosaur</strong></a>
+  <a href="https://bioengineer.org/discover-internet-of-things-editorial-reviews-five-year-expansion-and-ai-challenges/" target="_blank" rel="noopener noreferrer"><strong>Discover Internet of Things Editorial Reviews Five-Year Expansion and AI Challenges</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-03-01_00-52</em></p>
+<p align="center"><em>📅 Published: 2026-11-13_06-14</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
