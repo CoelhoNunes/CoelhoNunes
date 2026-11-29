@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://bioengineer.org/discover-internet-of-things-editorial-reviews-five-year-expansion-and-ai-challenges/" target="_blank" rel="noopener noreferrer"><strong>Discover Internet of Things Editorial Reviews Five-Year Expansion and AI Challenges</strong></a>
+  <a href="https://www.nature.com/articles/d41586-025-01523-z" target="_blank" rel="noopener noreferrer"><strong>DeepMind unveils ‘spectacular’ general-purpose science AI</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-11-13_06-14</em></p>
+<p align="center"><em>📅 Published: 2025-06-08_21-57</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
