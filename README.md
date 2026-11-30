@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://www.nature.com/articles/d41586-025-01523-z" target="_blank" rel="noopener noreferrer"><strong>DeepMind unveils ‘spectacular’ general-purpose science AI</strong></a>
+  <a href="https://bioengineer.org/attention-weights-turned-into-powerful-new-explanations-for-ai-transformers/" target="_blank" rel="noopener noreferrer"><strong>Attention Weights Turned Into Powerful New Explanations for AI Transformers</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2025-06-08_21-57</em></p>
+<p align="center"><em>📅 Published: 2026-09-24_04-23</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
