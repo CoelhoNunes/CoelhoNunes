@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://research.aimultiple.com/large-multimodal-models/" target="_blank" rel="noopener noreferrer"><strong>Large Multimodal Models (LMMs) vs LLMs in 2026</strong></a>
+  <a href="https://techxplore.com/news/2025-11-ai-language-bias-regional-german.html" target="_blank" rel="noopener noreferrer"><strong>AI language models show bias against regional German dialects</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-01-09_02-21</em></p>
+<p align="center"><em>📅 Published: 2025-11-14_02-04</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
