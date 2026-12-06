@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://www.cureus.com/articles/532670-artificial-intelligence-in-delirium-care-predicting-detecting-and-preventing-delirium-in-older-hospitalized-adults" target="_blank" rel="noopener noreferrer"><strong>Artificial Intelligence in Delirium Care: Predicting, Detecting, and Preventing Delirium in Older Hospitalized Adults</strong></a>
+  <a href="https://www.nature.com/articles/s41591-024-03425-5" target="_blank" rel="noopener noreferrer"><strong>The TRIPOD-LLM reporting guideline for studies using large language models</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-09-28_04-59</em></p>
+<p align="center"><em>📅 Published: 2025-05-29_08-38</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
