@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://theaiinsider.tech/2026/03/09/what-are-large-language-models-and-how-they-are-changing-the-world/" target="_blank" rel="noopener noreferrer"><strong>What are Large Language Models (LLMs) and How are they Changing the World?</strong></a>
+  <a href="https://www.cureus.com/articles/532670-artificial-intelligence-in-delirium-care-predicting-detecting-and-preventing-delirium-in-older-hospitalized-adults" target="_blank" rel="noopener noreferrer"><strong>Artificial Intelligence in Delirium Care: Predicting, Detecting, and Preventing Delirium in Older Hospitalized Adults</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-03-10_00-43</em></p>
+<p align="center"><em>📅 Published: 2026-09-28_04-59</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
