@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://sg.finance.yahoo.com/news/advanced-generative-ai-course-developers-172700112.html" target="_blank" rel="noopener noreferrer"><strong>Advanced Generative AI Course for Developers and Engineers - Interview Kickstart's New 2026 Program Focused on Model Development and Applied AI Systems</strong></a>
+  <a href="https://www.marktechpost.com/2025/06/21/this-ai-paper-introduces-wings-a-dual-learner-architecture-to-prevent-text-only-forgetting-in-multimodal-large-language-models/" target="_blank" rel="noopener noreferrer"><strong>This AI Paper Introduces WINGS: A Dual-Learner Architecture to Prevent Text-Only Forgetting in Multimodal Large Language Models</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-01-31_00-42</em></p>
+<p align="center"><em>📅 Published: 2025-06-22_02-22</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
