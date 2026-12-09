@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://www.marktechpost.com/2025/06/21/this-ai-paper-introduces-wings-a-dual-learner-architecture-to-prevent-text-only-forgetting-in-multimodal-large-language-models/" target="_blank" rel="noopener noreferrer"><strong>This AI Paper Introduces WINGS: A Dual-Learner Architecture to Prevent Text-Only Forgetting in Multimodal Large Language Models</strong></a>
+  <a href="https://bioengineer.org/new-ai-detector-spots-machine-written-science-papers-with-91-5-accuracy/" target="_blank" rel="noopener noreferrer"><strong>New AI Detector Spots Machine-Written Science Papers With 91.5% Accuracy</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2025-06-22_02-22</em></p>
+<p align="center"><em>📅 Published: 2026-10-06_05-59</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
