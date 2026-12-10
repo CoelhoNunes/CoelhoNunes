@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://bioengineer.org/new-ai-detector-spots-machine-written-science-papers-with-91-5-accuracy/" target="_blank" rel="noopener noreferrer"><strong>New AI Detector Spots Machine-Written Science Papers With 91.5% Accuracy</strong></a>
+  <a href="https://www.sttinfo.fi/tiedote/72551586/arthur-d-little-analysis-reveals-two-thirds-of-todays-ai-solutions-rely-on-machine-learning-not-models-from-major-ai-labs?publisherId=58763726&lang=en" target="_blank" rel="noopener noreferrer"><strong>Arthur D. Little Analysis Reveals Two-thirds of Today’s AI Solutions Rely on Machine Learning, Not Models From Major AI Labs</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-10-06_05-59</em></p>
+<p align="center"><em>📅 Published: 2026-12-04_00-48</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
