@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://www.sttinfo.fi/tiedote/72551586/arthur-d-little-analysis-reveals-two-thirds-of-todays-ai-solutions-rely-on-machine-learning-not-models-from-major-ai-labs?publisherId=58763726&lang=en" target="_blank" rel="noopener noreferrer"><strong>Arthur D. Little Analysis Reveals Two-thirds of Today’s AI Solutions Rely on Machine Learning, Not Models From Major AI Labs</strong></a>
+  <a href="https://hbr.org/2025/05/research-do-llms-have-values" target="_blank" rel="noopener noreferrer"><strong>Research: Do LLMs Have Values?</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-12-04_00-48</em></p>
+<p align="center"><em>📅 Published: 2025-06-07_02-18</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
