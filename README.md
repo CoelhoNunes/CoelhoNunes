@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://vocal.media/lifehack/ai-career-paths-to-explore-in-2025-roles-skills-and-salaries-that-matter" target="_blank" rel="noopener noreferrer"><strong>AI Career Paths to Explore in 2025: Roles, Skills, and Salaries That Matter</strong></a>
+  <a href="https://shattered.io/nvidia-backs-four-korean-ai-startups-coex-seoul-forum/" target="_blank" rel="noopener noreferrer"><strong>NVIDIA Backs 4 Korean AI Startups at Seoul Forum</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2025-10-18_01-51</em></p>
+<p align="center"><em>📅 Published: 2026-11-15_05-59</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
