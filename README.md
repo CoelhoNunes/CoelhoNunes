@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://shattered.io/nvidia-backs-four-korean-ai-startups-coex-seoul-forum/" target="_blank" rel="noopener noreferrer"><strong>NVIDIA Backs 4 Korean AI Startups at Seoul Forum</strong></a>
+  <a href="https://www.nature.com/articles/s42256-024-00963-y" target="_blank" rel="noopener noreferrer"><strong>Visual cognition in multimodal large language models</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-11-15_05-59</em></p>
+<p align="center"><em>📅 Published: 2025-06-08_16-37</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
