@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://www.nature.com/articles/s41598-024-66897-y" target="_blank" rel="noopener noreferrer"><strong>Predicting blood–brain barrier permeability of molecules with a large language model and machine learning</strong></a>
+  <a href="https://pubs.rsna.org/doi/10.1148/ryai.240631" target="_blank" rel="noopener noreferrer"><strong>The Evolution of Radiology Image Annotation in the Era of Large Language Models | Radiology: Artificial Intelligence</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2026-04-29_01-03</em></p>
+<p align="center"><em>📅 Published: 2025-08-23_01-56</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
