@@ -17,10 +17,10 @@
 <!-- START_ML_UPDATE -->
 
 <p align="center">
-  <a href="https://pubs.rsna.org/doi/10.1148/ryai.240631" target="_blank" rel="noopener noreferrer"><strong>The Evolution of Radiology Image Annotation in the Era of Large Language Models | Radiology: Artificial Intelligence</strong></a>
+  <a href="https://timesofindia.indiatimes.com/education/news/iit-bombay-introduces-new-e-pg-diploma-in-computer-science-and-ai-with-generative-ai-and-llm-modules/articleshow/133346257.cms" target="_blank" rel="noopener noreferrer"><strong>IIT Bombay introduces new e-PG Diploma in Computer Science and AI with Generative AI and LLM modules</strong></a>
 </p>
 
-<p align="center"><em>📅 Published: 2025-08-23_01-56</em></p>
+<p align="center"><em>📅 Published: 2026-08-20_01-41</em></p>
 
 <p align="center">
   <sub style="color:#FF4500; font-size:0.8em;">
